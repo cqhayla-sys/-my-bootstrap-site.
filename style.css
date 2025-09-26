@@ -1,0 +1,14 @@
+:root {
+    --primary: #dd3d8d;
+    --secondary: #6c757d;
+    --success: #198754;
+    --background-color:  #f3eaf7;
+}
+
+    .bg-primary-color{
+        background-color: var(--primary);
+    }
+
+    .text-secondary-color{
+        color: var(--secondary-color);
+    }
